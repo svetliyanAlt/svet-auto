@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/svetliyan/Desktop/Handle%20ma%20Business/01-Niches/Driving%20School%20V2/demoV2-code/instrumentation-client.ts"],"sourcesContent":["import { initBotId } from 'botid/client/core'\n\ninitBotId({ protect: [{ path: '/api/enquiry', method: 'POST' }] })\n"],"names":["protect","path","method"],"mappings":";AAAA;;AAEA,IAAA,8XAAS,EAAC;IAAEA,SAAS;QAAC;YAAEC,MAAM;YAAgBC,QAAQ;QAAO;KAAE;AAAC"}}]
+}
